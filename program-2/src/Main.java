@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter n: ");
+        int n = sc.nextInt();
+
+        int number = 1;
+        int count = 0;
+        do {
+            System.out.print(number + ", ");
+            number = number + 2;
+            count = count+1;
+        } while(count < n);
+    }
+}
